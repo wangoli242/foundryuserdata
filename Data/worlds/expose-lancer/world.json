@@ -1,15 +1,15 @@
 {
-  "title": "Expose Lancer 2",
+  "title": "Exposé - Lancer",
   "id": "expose-lancer",
   "system": "lancer",
-  "background": "assets/forte/gavleassets/christmastown.jpg",
+  "background": "assets/forte/expose/beachthing.webp",
   "coreVersion": "13.351",
   "compatibility": {
     "minimum": "13",
     "verified": "13"
   },
   "systemVersion": "3.1.3",
-  "lastPlayed": "Wed Dec 16 2026 01:40:13 GMT+0000 (Coordinated Universal Time)",
+  "lastPlayed": "Wed Dec 16 2026 02:07:53 GMT+0000 (Coordinated Universal Time)",
   "packs": [
     {
       "name": "pilot-items",
@@ -90,7 +90,7 @@
       "flags": {}
     }
   ],
-  "playtime": 3273610,
+  "playtime": 3274218,
   "description": "",
   "flags": {}
 }
